@@ -1,0 +1,60 @@
+{
+    "Proyectos": [
+        {
+            "nombre": "CataLaLata",
+            "imagen":"assets/images/all the latas.jpg"
+        },
+        {
+            "nombre": "Teatros Canal",
+            "imagen":"assets/images/canal mockup.jpeg"
+        },
+        {
+            "nombre": "El Duende",
+            "imagen":"assets/images/duende.png"
+        },
+        {
+            "nombre": "Filler",
+            "imagen":"assets/images/Captura de pantalla 2026-04-29 a las 11.06.58.png"
+        },
+        {
+            "nombre": "GIRL",
+            "imagen":"assets/images/Wrapped Hardcover Book Mockup.jpg"
+        },
+        {
+            "nombre": "TFG",
+            "imagen":"assets/images/Square_Book_Mockup_5.jpg"
+        },
+        {
+            "nombre": "Escenario 90s",
+            "imagen":"assets/images/RIVAS-VACIAMADRID-VIBRA-CON-TRES-FINES-DE-SEMANA-DE-MUSICA-I-LOVE-REGGAETON-LOVE-THE-90S-Y-LOVE-THE-TWENTIES3.jpg"
+        },
+        {
+            "nombre": "CataLaLata",
+            "imagen":"assets/images/all the latas.jpg"
+        },
+        {
+            "nombre": "Teatros Canal",
+            "imagen":"assets/images/canal mockup.jpeg"
+        },
+        {
+            "nombre": "El Duende",
+            "imagen":"assets/images/duende.png"
+        },
+        {
+            "nombre": "Filler",
+            "imagen":"assets/images/Captura de pantalla 2026-04-29 a las 11.06.58.png"
+        },
+        {
+            "nombre": "GIRL",
+            "imagen":"assets/images/Wrapped Hardcover Book Mockup.jpg"
+        },
+        {
+            "nombre": "TFG",
+            "imagen":"assets/images/Square_Book_Mockup_5.jpg"
+        },
+        {
+            "nombre": "Escenario 90s",
+            "imagen":"assets/images/RIVAS-VACIAMADRID-VIBRA-CON-TRES-FINES-DE-SEMANA-DE-MUSICA-I-LOVE-REGGAETON-LOVE-THE-90S-Y-LOVE-THE-TWENTIES3.jpg"
+        }
+    ]
+}
