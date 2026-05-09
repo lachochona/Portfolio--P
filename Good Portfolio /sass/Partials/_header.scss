@@ -3,7 +3,6 @@
     --cream: #{$cream};
     --ink: #{$ink};
     --border: #{$border};
-    --font-display: #{$font-display};
     --font-body: #{$font-body};
 }
 
@@ -67,6 +66,7 @@ html {
 
 body {
     background-color: $whitish;
+    margin: 0;
     color: $ink;
     font-family: $font-body;
     min-height: 100vh;
@@ -157,6 +157,7 @@ body {
 
 // texto en movimiento //
 .carusel {
+    fill: 100%;
     margin-top: 55px;
     font-size: 15px;
     padding-block: 0px;
@@ -228,6 +229,18 @@ body {
         padding: 12px 16px;
     }
 
+    .nav-left {
+        display: flex;
+        gap: 0.5rem;
+    
+        a {
+            font-size: 1rem;
+            gap: 0.5rem;
+            padding: 0.5rem;
+        }
+    
+    }
+
     .nav-btn {
         padding: 5px 12px;
         font-size: 0.8rem;
@@ -241,5 +254,8 @@ body {
     .about-section,
     .contact-section {
         padding: 70px 24px;
+    }
+    .carusel {
+        padding-top: 0.5rem;
     }
 }
