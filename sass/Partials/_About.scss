@@ -1,0 +1,85 @@
+.about {
+    margin-top: 5rem;
+    margin-left: 10rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  
+  .about__title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 5rem;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+  }
+  
+  .about__bio {
+    font-family: $font-body;
+    font-size: 0.88rem;
+    line-height: 1.75;
+  }
+  
+  .about__photos {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .polaroid {
+    transform: rotate(-7deg);
+    background: $whitish;
+    box-shadow: 6px 4px 18px rgba(0, 0, 0, 0.8);
+    width: 25rem;
+    height: 30rem;
+  
+    img {
+    
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  .textdecoration{
+    color: $ink;
+  }
+  
+// ─── Responsive ───────────────────────────────────────────────
+@media (max-width: 400px){
+  .about {
+    flex-direction: column;
+    margin-top: 2rem;
+    margin-left: 2rem;
+    display: flex;
+  }
+  
+  .about__title {
+    
+    font-size: 3rem;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+  }
+  
+  .about__bio {
+    font-size: 0.80rem;
+  }
+  
+  .about__photos {
+  
+    display: flex;
+    align-items: center;
+    padding-bottom: 4rem;
+
+  }
+  
+  .polaroid {
+  
+    background: $whitish;
+    box-shadow: 6px 4px 18px rgba(0, 0, 0, 0.8);
+    width: 18rem;
+    height: 22rem;
+  }
+
+}

@@ -1,0 +1,113 @@
+body {
+    height: 100vh;
+    margin: 0;
+
+    align-items: center;
+}
+
+.carousel {
+    padding-top: 1rem;
+    display: grid;
+    display: block;
+    overflow: hidden;
+}
+
+.carousel--track {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+
+    animation: auto-scroll 60s infinite linear;
+
+    .carousel--row {
+        display: inline-block;
+        white-space: nowrap;
+    }
+}
+
+.ImagenCarusel {
+    display: inline-block;
+    text-align: center;
+    height: 32rem;
+    width: 30rem;
+    vertical-align: middle;
+
+
+    margin-right: -10px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    transition: opacity 150ms;
+
+    &:hover {
+        color: $ink;
+        opacity: 50%;
+    }
+}
+
+@keyframes auto-scroll {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+.typelttext {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+
+    .Welcometext {
+        margin: 0;
+        font-size: 5rem;
+    }
+
+}
+
+.portfoliotext {
+    margin-top: 5rem;
+    line-height: 70%;
+    font-weight: 600;
+    margin: 0;
+    font-size: 9rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+// ─── Responsive ───────────────────────────────────────────────
+@media (max-width: 400px) {
+    .typelttext {
+        padding-top: 3rem;
+        .Welcometext {
+            padding: 0;
+            margin: 0;
+            font-size: 2.5rem;
+        }
+    }
+
+    .portfoliotext {
+        padding: 0;
+        margin: 0;
+        font-size: 4rem;
+
+    }
+
+    .ImagenCarusel {
+        display: inline-block;
+        text-align: center;
+        height: 35rem;
+        width: 32rem;
+        
+    
+    
+        &:hover {
+            opacity: 1;
+        }
+    }
+}

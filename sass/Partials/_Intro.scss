@@ -1,0 +1,49 @@
+body {
+    height: 100vh;
+    align-items: center;
+  }
+  
+  .carousel {
+    display: block;
+    overflow: hidden;
+  }
+  
+  .carousel--track {
+    padding-top: 1.5rem;
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    
+    animation: auto-scroll 60s infinite linear;
+    
+    .carousel--row {
+      display: inline-block;
+      white-space: nowrap;
+    }
+  }
+  
+  .item {
+    padding: 30px 120px;
+    display: inline-block;
+    width: 15rem;
+    height: 25rem;
+    border-radius: 12px;
+    
+    text-align: center;
+    vertical-align: middle;
+    background-color: #CCCCCC;
+    opacity: .75;
+    
+    &:nth-child(even) {
+      background-color: #EEEEEE;
+    }
+    
+    transition: opacity 150ms;
+    
+    &:hover {
+      opacity: 1;
+    }
+  }
+  
+ 
+  
